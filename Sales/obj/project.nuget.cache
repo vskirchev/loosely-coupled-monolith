@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "dgSpecHash": "qIzfwcP8s0VuKx97osUmBDh4Zyl08NrTMX0dZ3adVHDpJTfLz2rZRod2nbTbO5lwqEENa25XW2aT5yiE+5sg3A==",
+  "success": true,
+  "projectFilePath": "/Users/vskirchev/repos/loosely-coupled-monolith/Sales/Sales.csproj",
+  "expectedPackageFiles": [
+    "/Users/vskirchev/.nuget/packages/dotnetcore.cap/8.0.0/dotnetcore.cap.8.0.0.nupkg.sha512",
+    "/Users/vskirchev/.nuget/packages/microsoft.extensions.configuration.abstractions/8.0.0/microsoft.extensions.configuration.abstractions.8.0.0.nupkg.sha512",
+    "/Users/vskirchev/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "/Users/vskirchev/.nuget/packages/microsoft.extensions.diagnostics.abstractions/8.0.0/microsoft.extensions.diagnostics.abstractions.8.0.0.nupkg.sha512",
+    "/Users/vskirchev/.nuget/packages/microsoft.extensions.fileproviders.abstractions/8.0.0/microsoft.extensions.fileproviders.abstractions.8.0.0.nupkg.sha512",
+    "/Users/vskirchev/.nuget/packages/microsoft.extensions.hosting.abstractions/8.0.0/microsoft.extensions.hosting.abstractions.8.0.0.nupkg.sha512",
+    "/Users/vskirchev/.nuget/packages/microsoft.extensions.logging.abstractions/8.0.0/microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
+    "/Users/vskirchev/.nuget/packages/microsoft.extensions.options/8.0.0/microsoft.extensions.options.8.0.0.nupkg.sha512",
+    "/Users/vskirchev/.nuget/packages/microsoft.extensions.primitives/8.0.0/microsoft.extensions.primitives.8.0.0.nupkg.sha512",
+    "/Users/vskirchev/.nuget/packages/system.diagnostics.diagnosticsource/8.0.0/system.diagnostics.diagnosticsource.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

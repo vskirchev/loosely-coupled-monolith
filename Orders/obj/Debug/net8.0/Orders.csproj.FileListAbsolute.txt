@@ -1,0 +1,15 @@
+/Users/vskirchev/repos/loosely-coupled-monolith/Orders/obj/Debug/net8.0/Orders.csproj.AssemblyReference.cache
+/Users/vskirchev/repos/loosely-coupled-monolith/Orders/obj/Debug/net8.0/Orders.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vskirchev/repos/loosely-coupled-monolith/Orders/obj/Debug/net8.0/Orders.AssemblyInfoInputs.cache
+/Users/vskirchev/repos/loosely-coupled-monolith/Orders/obj/Debug/net8.0/Orders.AssemblyInfo.cs
+/Users/vskirchev/repos/loosely-coupled-monolith/Orders/obj/Debug/net8.0/Orders.csproj.CoreCompileInputs.cache
+/Users/vskirchev/repos/loosely-coupled-monolith/Orders/bin/Debug/net8.0/Orders.deps.json
+/Users/vskirchev/repos/loosely-coupled-monolith/Orders/bin/Debug/net8.0/Orders.dll
+/Users/vskirchev/repos/loosely-coupled-monolith/Orders/bin/Debug/net8.0/Orders.pdb
+/Users/vskirchev/repos/loosely-coupled-monolith/Orders/bin/Debug/net8.0/Orders.Contracts.dll
+/Users/vskirchev/repos/loosely-coupled-monolith/Orders/bin/Debug/net8.0/Orders.Contracts.pdb
+/Users/vskirchev/repos/loosely-coupled-monolith/Orders/obj/Debug/net8.0/Orders.csproj.CopyComplete
+/Users/vskirchev/repos/loosely-coupled-monolith/Orders/obj/Debug/net8.0/Orders.dll
+/Users/vskirchev/repos/loosely-coupled-monolith/Orders/obj/Debug/net8.0/refint/Orders.dll
+/Users/vskirchev/repos/loosely-coupled-monolith/Orders/obj/Debug/net8.0/Orders.pdb
+/Users/vskirchev/repos/loosely-coupled-monolith/Orders/obj/Debug/net8.0/ref/Orders.dll

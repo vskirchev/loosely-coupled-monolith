@@ -1,0 +1,11 @@
+/Users/vskirchev/repos/loosely-coupled-monolith/Sales.Contracts/bin/Debug/net8.0/Sales.Contracts.deps.json
+/Users/vskirchev/repos/loosely-coupled-monolith/Sales.Contracts/bin/Debug/net8.0/Sales.Contracts.dll
+/Users/vskirchev/repos/loosely-coupled-monolith/Sales.Contracts/bin/Debug/net8.0/Sales.Contracts.pdb
+/Users/vskirchev/repos/loosely-coupled-monolith/Sales.Contracts/obj/Debug/net8.0/Sales.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vskirchev/repos/loosely-coupled-monolith/Sales.Contracts/obj/Debug/net8.0/Sales.Contracts.AssemblyInfoInputs.cache
+/Users/vskirchev/repos/loosely-coupled-monolith/Sales.Contracts/obj/Debug/net8.0/Sales.Contracts.AssemblyInfo.cs
+/Users/vskirchev/repos/loosely-coupled-monolith/Sales.Contracts/obj/Debug/net8.0/Sales.Contracts.csproj.CoreCompileInputs.cache
+/Users/vskirchev/repos/loosely-coupled-monolith/Sales.Contracts/obj/Debug/net8.0/Sales.Contracts.dll
+/Users/vskirchev/repos/loosely-coupled-monolith/Sales.Contracts/obj/Debug/net8.0/refint/Sales.Contracts.dll
+/Users/vskirchev/repos/loosely-coupled-monolith/Sales.Contracts/obj/Debug/net8.0/Sales.Contracts.pdb
+/Users/vskirchev/repos/loosely-coupled-monolith/Sales.Contracts/obj/Debug/net8.0/ref/Sales.Contracts.dll
